@@ -1,1 +1,1 @@
-![](https://drive.google.com/open?id=1cqTjHoIIZqyTjFwTMrQPrAcUwjgIsK7z)
+![](https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/mapa.PNG)
