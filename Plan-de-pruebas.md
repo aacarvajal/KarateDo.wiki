@@ -261,3 +261,71 @@
     <td class="tg-0pky" colspan="2"><span style="font-weight:bold">Criterios de Aceptación:</span><br><br>1. Se edita correctamente cada elemento del participantes<br>2. Se actualiza correctamente en el listado de participantes<br>3. No es posible eliminar participantes dado que no existe esta opción<br>4. Se edita correctamente cada categoría<br>5. Se actualiza correctamente en el listado de categorias<br>6. Se actualizan correctamente los datos<br>7. No es posible eliminar categorías dado que no existe esta opción<br></td>
   </tr>
 </table>
+
+<table class="tg">
+  <tr>
+    <th class="tg-zlqz" colspan="2">Información General</th>
+  </tr>
+  <tr>
+    <td class="tg-fymr">Identificador de caso de uso:</td>
+    <td class="tg-3qbk">CU-004</td>
+  </tr>
+  <tr>
+    <td class="tg-fymr">Nombre de caso de uso:</td>
+    <td class="tg-3qbk">CONTROL DE DATOS</td>
+  </tr>
+  <tr>
+    <td class="tg-fymr">Descripción Prueba:</td>
+    <td class="tg-3qbk">Probamos que solo nos permita introducir los datos del tipo<br>solicitado y no nos permite introducir campos vacíos.</td>
+  </tr>
+  <tr>
+    <td class="tg-fymr">Responsable:</td>
+    <td class="tg-3qbk">Alvaro Cabezas Martos</td>
+  </tr>
+  <tr>
+    <td class="tg-zlqz" colspan="2">Prerrequisitos</td>
+  </tr>
+  <tr>
+    <td class="tg-3qbk" colspan="2">Insertar exclusivamente los datos del tipo que nos solicita y no nos permite introducir campos vacíos.</td>
+  </tr>
+  <tr>
+    <td class="tg-c3ow" colspan="2"><span style="font-weight:bold">Descripción de Casos de Prueba</span></td>
+  </tr>
+  <tr>
+    <td class="tg-0pky" colspan="2"><span style="font-weight:bold">Caso</span>:<span style="font-weight:bold"> </span>Comprobamos en insertar categorías y participantes cada campo solo te permita introducir<br>los tipos de datos solicitados. Dejamos campos vacios para comprobar que no podemos<br>insertarlos.</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky" colspan="2"><span style="font-weight:bold">Instrucciones de Prueba:</span><br><br>1. Ingresamos en editar Participante<br>2. Comprobamos campo a campo que no nos deje introducir datos no deseados<br>3. Ingresamos en Categorías<br>4. Comprobamos campo a campo que no nos deje introducir datos no deseados<br>5. Probamos a insertar uno o varios campos vacios en participante<br>6. Probamos a insertar uno o varios campos vacios en categoria<br></td>
+  </tr>
+  <tr>
+    <td class="tg-fymr">Escenarios de prueba<br>Respuesta esperada de la aplicación</td>
+    <td class="tg-fymr">Coincide (Si/No)</td>
+  </tr>
+  <tr>
+    <td class="tg-n833">1</td>
+    <td class="tg-kaq8">SI</td>
+  </tr>
+  <tr>
+    <td class="tg-n833">2</td>
+    <td class="tg-kaq8">SI</td>
+  </tr>
+  <tr>
+    <td class="tg-n833">3</td>
+    <td class="tg-kaq8">SI</td>
+  </tr>
+  <tr>
+    <td class="tg-n833">4</td>
+    <td class="tg-kaq8">SI</td>
+  </tr>
+  <tr>
+    <td class="tg-n833">5</td>
+    <td class="tg-kaq8">NO</td>
+  </tr>
+  <tr>
+    <td class="tg-n833">6</td>
+    <td class="tg-kaq8">NO</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky" colspan="2"><span style="font-weight:bold">Criterios de Aceptación:</span><br><br>Criterios de Aceptación<br>1. No nos permite insertar datos no deseados en ningun campo<br>2. La edad se introduce en números y solo en números<br>3. El campo grado se controla mediante ListView<br>4. El campo categorias se controla mediante ListView<br>5. No nos permite introducir participantes vacios<br>6. No nos permite introducir categorias vacias<br></td>
+  </tr>
+</table>
