@@ -79,19 +79,19 @@
     <th class="tg-zlqz" colspan="2">Información General</th>
   </tr>
   <tr>
-    <td class="tg-fymr">**Identificador de caso de uso**:</td>
+    <td class="tg-fymr">Identificador de caso de uso:</td>
     <td class="tg-3qbk">CU-002</td>
   </tr>
   <tr>
-    <td class="tg-fymr">**Nombre de caso de uso**:</td>
+    <td class="tg-fymr">Nombre de caso de uso:</td>
     <td class="tg-3qbk">INSERCIÓN DE DATOS Y ACTUALIZACIÓN DE<br>LISTADOS</td>
   </tr>
   <tr>
-    <td class="tg-fymr">**Descripción Prueba**:</td>
+    <td class="tg-fymr">Descripción Prueba:</td>
     <td class="tg-3qbk">Insertamos datos tanto en participantes como en categorias</td>
   </tr>
   <tr>
-    <td class="tg-fymr">**Responsable:</td>
+    <td class="tg-fymr">Responsable:</td>
     <td class="tg-3qbk">Alvaro Cabezas Martos</td>
   </tr>
   <tr>
