@@ -183,13 +183,13 @@
     <td class="tg-3qbk">Alvaro Cabezas Martos</td>
   </tr>
   <tr>
-    <td class="tg-zlqz" colspan="2">Prerrequisitos</td>
+    <th class="tg-zlqz" colspan="2">Prerrequisitos</th>
   </tr>
   <tr>
     <td class="tg-3qbk" colspan="2">Editar correctamente la categoria y el participante deseado. Asi como eliminar dichos datos</td>
   </tr>
   <tr>
-    <td class="tg-c3ow" colspan="2"><span style="font-weight:bold">Descripción de Casos de Prueba</span></td>
+    <th class="tg-c3ow" colspan="2"><span style="font-weight:bold">Descripción de Casos de Prueba</span></th>
   </tr>
   <tr>
     <td class="tg-0pky" colspan="2"><span style="font-weight:bold">Caso</span>:<span style="font-weight:bold"> </span>Editamos varios participantes y categorias y posteriormente eliminamos ambos</td>
@@ -283,13 +283,13 @@
     <td class="tg-3qbk">Alvaro Cabezas Martos</td>
   </tr>
   <tr>
-    <td class="tg-zlqz" colspan="2">Prerrequisitos</td>
+    <th class="tg-zlqz" colspan="2">Prerrequisitos</th>
   </tr>
   <tr>
     <td class="tg-3qbk" colspan="2">Insertar exclusivamente los datos del tipo que nos solicita y no nos permite introducir campos vacíos.</td>
   </tr>
   <tr>
-    <td class="tg-c3ow" colspan="2"><span style="font-weight:bold">Descripción de Casos de Prueba</span></td>
+    <th class="tg-c3ow" colspan="2"><span style="font-weight:bold">Descripción de Casos de Prueba</span></th>
   </tr>
   <tr>
     <td class="tg-0pky" colspan="2"><span style="font-weight:bold">Caso</span>:<span style="font-weight:bold"> </span>Comprobamos en insertar categorías y participantes cada campo solo te permita introducir<br>los tipos de datos solicitados. Dejamos campos vacios para comprobar que no podemos<br>insertarlos.</td>
