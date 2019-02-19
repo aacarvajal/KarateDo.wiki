@@ -3,19 +3,19 @@
     <th class="tg-zlqz" colspan="2">Información General</th>
   </tr>
   <tr>
-    <td class="tg-fymr">Identificador de caso de uso:</td>
+    <td class="tg-fymr"><strong>Identificador de caso de uso:</strong></td>
     <td class="tg-3qbk">CU-001</td>
   </tr>
   <tr>
-    <td class="tg-fymr">Nombre de caso de uso:</td>
+    <td class="tg-fymr"><strong>Nombre de caso de uso:</strong></td>
     <td class="tg-3qbk">Navegación entre los diferentes Tabs</td>
   </tr>
   <tr>
-    <td class="tg-fymr">Descripción Prueba:</td>
+    <td class="tg-fymr"><strong>Descripción Prueba:</strong></td>
     <td class="tg-3qbk">Hacemos click en los diferentes Tabs y comprobamos que se<br>redirigen adecuadamente</td>
   </tr>
   <tr>
-    <td class="tg-fymr">Responsable:</td>
+    <td class="tg-fymr"><strong>Responsable:</strong></td>
     <td class="tg-3qbk">Alvaro Cabezas Martos</td>
   </tr>
   <tr>
@@ -79,19 +79,19 @@
     <th class="tg-zlqz" colspan="2">Información General</th>
   </tr>
   <tr>
-    <td class="tg-fymr">Identificador de caso de uso:</td>
+    <td class="tg-fymr"><strong>Identificador de caso de uso:</strong></td>
     <td class="tg-3qbk">CU-002</td>
   </tr>
   <tr>
-    <td class="tg-fymr">Nombre de caso de uso:</td>
+    <td class="tg-fymr"><strong>Nombre de caso de uso:</strong></td>
     <td class="tg-3qbk">INSERCIÓN DE DATOS Y ACTUALIZACIÓN DE<br>LISTADOS</td>
   </tr>
   <tr>
-    <td class="tg-fymr">Descripción Prueba:</td>
+    <td class="tg-fymr"><strong>Descripción Prueba:</strong></td>
     <td class="tg-3qbk">Insertamos datos tanto en participantes como en categorias</td>
   </tr>
   <tr>
-    <td class="tg-fymr">Responsable:</td>
+    <td class="tg-fymr"><strong>Responsable:</strong></td>
     <td class="tg-3qbk">Alvaro Cabezas Martos</td>
   </tr>
   <tr>
@@ -167,19 +167,19 @@
     <th class="tg-zlqz" colspan="2">Información General</th>
   </tr>
   <tr>
-    <td class="tg-fymr">Identificador de caso de uso:</td>
+    <td class="tg-fymr"><strong>Identificador de caso de uso:</strong></td>
     <td class="tg-3qbk">CU-003</td>
   </tr>
   <tr>
-    <td class="tg-fymr">Nombre de caso de uso:</td>
+    <td class="tg-fymr"><strong>Nombre de caso de uso:</strong></td>
     <td class="tg-3qbk">EDITAR Y ELIMINAR DATOS</td>
   </tr>
   <tr>
-    <td class="tg-fymr">Descripción Prueba:</td>
+    <td class="tg-fymr"><strong>Descripción Prueba:</strong></td>
     <td class="tg-3qbk">Probamos a editar un elemento y posteriormente intentar<br>eliminar ese mismo elemento.</td>
   </tr>
   <tr>
-    <td class="tg-fymr">Responsable:</td>
+    <td class="tg-fymr"><strong>Responsable:</strong></td>
     <td class="tg-3qbk">Alvaro Cabezas Martos</td>
   </tr>
   <tr>
@@ -267,19 +267,19 @@
     <th class="tg-zlqz" colspan="2">Información General</th>
   </tr>
   <tr>
-    <td class="tg-fymr">Identificador de caso de uso:</td>
+    <td class="tg-fymr"><strong>Identificador de caso de uso:</strong></td>
     <td class="tg-3qbk">CU-004</td>
   </tr>
   <tr>
-    <td class="tg-fymr">Nombre de caso de uso:</td>
+    <td class="tg-fymr"><strong>Nombre de caso de uso:</strong></td>
     <td class="tg-3qbk">CONTROL DE DATOS</td>
   </tr>
   <tr>
-    <td class="tg-fymr">Descripción Prueba:</td>
+    <td class="tg-fymr"><strong>Descripción Prueba:</strong></td>
     <td class="tg-3qbk">Probamos que solo nos permita introducir los datos del tipo<br>solicitado y no nos permite introducir campos vacíos.</td>
   </tr>
   <tr>
-    <td class="tg-fymr">Responsable:</td>
+    <td class="tg-fymr"><strong>Responsable:</strong></td>
     <td class="tg-3qbk">Alvaro Cabezas Martos</td>
   </tr>
   <tr>
@@ -335,19 +335,19 @@
     <th class="tg-zlqz" colspan="2">Información General</th>
   </tr>
   <tr>
-    <td class="tg-fymr">Identificador de caso de uso:</td>
+    <td class="tg-fymr"><strong>Identificador de caso de uso:</strong></td>
     <td class="tg-3qbk">CU-005</td>
   </tr>
   <tr>
-    <td class="tg-fymr">Nombre de caso de uso:</td>
+    <td class="tg-fymr"><strong>Nombre de caso de uso:</strong></td>
     <td class="tg-3qbk">ELEMENTOS NATIVOS</td>
   </tr>
   <tr>
-    <td class="tg-fymr">Descripción Prueba:</td>
+    <td class="tg-fymr"><strong>Descripción Prueba:</strong></td>
     <td class="tg-3qbk">Probamos el correcto funcionamiento de los elementos<br>nativos introducidos.</td>
   </tr>
   <tr>
-    <td class="tg-fymr">Responsable:</td>
+    <td class="tg-fymr"><strong>Responsable:</strong></td>
     <td class="tg-3qbk">Alvaro Cabezas Martos</td>
   </tr>
   <tr>
