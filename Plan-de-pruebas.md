@@ -326,6 +326,74 @@
     <td class="tg-kaq8">NO</td>
   </tr>
   <tr>
-    <td class="tg-0pky" colspan="2"><span style="font-weight:bold">Criterios de Aceptación:</span><br><br>Criterios de Aceptación<br>1. No nos permite insertar datos no deseados en ningun campo<br>2. La edad se introduce en números y solo en números<br>3. El campo grado se controla mediante ListView<br>4. El campo categorias se controla mediante ListView<br>5. No nos permite introducir participantes vacios<br>6. No nos permite introducir categorias vacias<br></td>
+    <td class="tg-0pky" colspan="2"><span style="font-weight:bold">Criterios de Aceptación:</span><br>1. No nos permite insertar datos no deseados en ningun campo<br>2. La edad se introduce en números y solo en números<br>3. El campo grado se controla mediante ListView<br>4. El campo categorias se controla mediante ListView<br>5. No nos permite introducir participantes vacios<br>6. No nos permite introducir categorias vacias<br></td>
+  </tr>
+</table>
+
+<table class="tg">
+  <tr>
+    <th class="tg-zlqz" colspan="2">Información General</th>
+  </tr>
+  <tr>
+    <td class="tg-fymr">Identificador de caso de uso:</td>
+    <td class="tg-3qbk">CU-005</td>
+  </tr>
+  <tr>
+    <td class="tg-fymr">Nombre de caso de uso:</td>
+    <td class="tg-3qbk">ELEMENTOS NATIVOS</td>
+  </tr>
+  <tr>
+    <td class="tg-fymr">Descripción Prueba:</td>
+    <td class="tg-3qbk">Probamos el correcto funcionamiento de los elementos<br>nativos introducidos.</td>
+  </tr>
+  <tr>
+    <td class="tg-fymr">Responsable:</td>
+    <td class="tg-3qbk">Alvaro Cabezas Martos</td>
+  </tr>
+  <tr>
+    <th class="tg-zlqz" colspan="2">Prerrequisitos</th>
+  </tr>
+  <tr>
+    <td class="tg-3qbk" colspan="2">Elementos nativos deben funcionar correctamente, asi como solicitar los permisos necesarios para<br>acceder a estos.</td>
+  </tr>
+  <tr>
+    <th class="tg-c3ow" colspan="2"><span style="font-weight:bold">Descripción de Casos de Prueba</span></th>
+  </tr>
+  <tr>
+    <td class="tg-0pky" colspan="2"><span style="font-weight:bold">Caso</span>:<span style="font-weight:bold"> </span>Probaremos los 2 elementos nativos usados (Vibracion y Linterna)</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky" colspan="2"><span style="font-weight:bold">Instrucciones de Prueba:</span><br><br>1. Abrimos el menú<br>2. Pulsamos en linterna<br>3. Aceptamos permisos solicitados<br>4. Comprobamos que la linterna funciona<br>5. Pulsamos en vibración<br><br>6. Comprobamos que funciona la vibracion<br></td>
+  </tr>
+  <tr>
+    <td class="tg-fymr">Escenarios de prueba<br>Respuesta esperada de la aplicación</td>
+    <td class="tg-fymr">Coincide (Si/No)</td>
+  </tr>
+  <tr>
+    <td class="tg-n833">1</td>
+    <td class="tg-kaq8">SI</td>
+  </tr>
+  <tr>
+    <td class="tg-n833">2</td>
+    <td class="tg-kaq8">SI</td>
+  </tr>
+  <tr>
+    <td class="tg-n833">3</td>
+    <td class="tg-kaq8">SI</td>
+  </tr>
+  <tr>
+    <td class="tg-n833">4</td>
+    <td class="tg-kaq8">SI</td>
+  </tr>
+  <tr>
+    <td class="tg-n833">5</td>
+    <td class="tg-kaq8">SI</td>
+  </tr>
+  <tr>
+    <td class="tg-n833">6</td>
+    <td class="tg-kaq8">SI</td>
+  </tr>
+  <tr>
+    <td class="tg-0pky" colspan="2"><span style="font-weight:bold">Criterios de Aceptación:</span><br><br>1. Se solicita permisos para usar la linterna<br>2. La linterna funciona correctamente<br>3. No nos solicita permisos para la vibración (Ya los hemos aceptado en la linterna)<br>4. Vibración funciona correctamente<br></td>
   </tr>
 </table>
