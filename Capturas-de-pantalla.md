@@ -1,4 +1,4 @@
-![Tab1]https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/tab1.PNG(ar)
+![Tab1](https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/tab1.PNG)
 ![Tab1-1]https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/tab1-1.PNG
 ![Tab2]https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/tab2.PNG
 ![Tab3]https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/tab3.PNG
