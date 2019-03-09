@@ -1,9 +1,9 @@
-https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/tab1.PNG
-https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/tab1-1.PNG
-https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/tab2.PNG
-https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/tab3.PNG
-https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/tab4.PNG
-https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/a%C3%B1adir%20puntuacion.PNG
+![Tab1]https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/tab1.PNG(ar)
+![Tab1-1]https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/tab1-1.PNG
+![Tab2]https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/tab2.PNG
+![Tab3]https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/tab3.PNG
+![Tab4]https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/tab4.PNG
+(https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/a%C3%B1adir%20puntuacion.PNG)
 https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/editar%20participante.PNG
 https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/a%C3%B1adir%20puntuacion.PNG
 https://github.com/aacarvajal/KarateDo/blob/master/src/assets/imgs/editar%20categoria.PNG
